@@ -1,0 +1,23 @@
+# Downloaded model package (~40 GB) and its completion marker
+/qwen4-masterclass/
+
+# Model weights / compiled Loom programs (large binaries)
+*.gguf
+*.loom
+*.loombc
+
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Runtime artifacts
+*.log
+*.pid
+.python-version
+
+# OS / editor noise
+.DS_Store
+.idea/
+.vscode/
