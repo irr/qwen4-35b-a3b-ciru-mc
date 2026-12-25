@@ -1,5 +1,7 @@
 # Qwen4-35B-A3B-Ciru-MASTERCLASS — local runner
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
+
 One-command local server for [`ciruai/Qwen4-35B-A3B-Ciru-MASTERCLASS`](https://huggingface.co/ciruai/Qwen4-35B-A3B-Ciru-MASTERCLASS), a Wave32 G4/G3 Loom package for AMD Strix Halo with an exact Q8_0 per-layer embedding (PLE) shard, a dedicated MTP draft, and a BF16 vision projector.
 
 `run.sh` downloads the model on first run (resumable) and serves it through the `hrx-loom` runtime on **`0.0.0.0:8000`**, exposing an OpenAI-compatible API. Both the downloader (`hf`) and the runtime (`loom-serve`) are run through [`uvx`](https://docs.astral.sh/uv/), so nothing is installed globally.
@@ -185,6 +187,10 @@ The default `vision-mtp-1m-c8` preset configures up to 1,048,576 context tokens 
 | `.gitignore` | Keeps the model package, weights and caches out of git |
 | `qwen4-masterclass/` | Downloaded model package (git-ignored) |
 
-## License
+## Model License
 
 The model is released under **Apache-2.0**. See the [model card](https://huggingface.co/ciruai/Qwen4-35B-A3B-Ciru-MASTERCLASS) for details and benchmark results.
+
+## License
+
+Released under the **MIT + NO CLAUDE License (`MITNC-1.0`, `LicenseRef-MITNC-1.0`)** — see [`LICENSE`](LICENSE). Permissive MIT-style rights (use, copy, modify, merge, publish, distribute, sublicense, and/or sell, including commercial and research use) are granted to everyone except Excluded Parties as defined in Section 2 of [`LICENSE`](LICENSE).
